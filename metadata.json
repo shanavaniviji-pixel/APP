@@ -1,0 +1,6 @@
+{
+  "name": "ARISE Hotel & Resort Management",
+  "description": "Comprehensive hotel management and booking mobile application with multi-role access (Customer, Receptionist, Admin), real-time booking engine, cancellation & refund workflow, Gemini-powered multilingual AI concierge, and Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

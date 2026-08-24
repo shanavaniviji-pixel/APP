@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0A0B0D;
+  --surface: #15171C;
+  --surface-hover: #1E2128;
+  --accent: #C5A059;
+  --accent-light: #D4AF37;
+  --text: #FFFFFF;
+  --text-muted: #8E9299;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.glass-panel {
+  background: rgba(21, 23, 28, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.bento-card {
+  border-radius: 20px;
+  background: #15171C;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.bento-card:hover {
+  border-color: rgba(197, 160, 89, 0.35);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+.accent-pill {
+  background: rgba(197, 160, 89, 0.15);
+  color: #C5A059;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+}
+
+.accent-btn {
+  background-color: #C5A059;
+  color: #0A0B0D;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.accent-btn:hover {
+  background-color: #D4AF37;
+  transform: translateY(-1px);
+}
